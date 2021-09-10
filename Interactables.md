@@ -4,7 +4,7 @@ interactable objects are props which the player can interact with. The closest i
 
 The highlighted object is interacted with using "Space" or corresponding key for action specific usage. 
 
-There are two main types of interactables. Buttons and props.
+There are two main types of interactables. **Buttons** and **props**.
 
 **Button interactables** are to swap the controls and action of the player visualized in the action bar.
 
