@@ -8,9 +8,9 @@ The left and right movement is the default movements available for the player wh
 
 Project paths:
 
-LEFT MOVEMENT Assets/Scripts/Actions/PlayerActions/MoveLeft.cs
+Assets/Scripts/Actions/PlayerActions/MoveLeft.cs
 
-RIGHT MOVEMENT Assets/Scripts/Actions/PlayerActions/MoveRight.cs
+Assets/Scripts/Actions/PlayerActions/MoveRight.cs
 
 # JUMP
 ## About
