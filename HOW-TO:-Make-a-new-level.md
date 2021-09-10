@@ -9,15 +9,15 @@ Place any swapable keys under the SwapableKeys object.
 ## Checklist
 *Make sure the following objects are included in the scene (Should be if nobody messes it up)
 
-** MainCamera
-** StartCage
-** GoalFlag
-** Player
-** InteractablePool
-** SceneMerger
-** AudioManager
-** SpriteReferences
-** GameSession
+* MainCamera
+* StartCage
+* GoalFlag
+* Player
+* InteractablePool
+* SceneMerger
+* AudioManager
+* SpriteReferences
+* GameSession
 
 Make sure the level is playable from start to finish.
 
