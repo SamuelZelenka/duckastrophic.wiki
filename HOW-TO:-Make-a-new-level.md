@@ -2,6 +2,8 @@
 
 To make a level duplicate the GameScene template in _Assets/Scenes/GameSceneTemplate.unity_
 
+#Structure
+
 Under Props in the hierarchy you find dynamic and static child objects. place scene objects accordingly into these objects. You may create further child objects. 
 
 Place any swapable keys under the SwapableKeys object.
