@@ -7,6 +7,7 @@ The highlighted object is interacted with using "Space" or corresponding key for
 There are two main types of interactables. Buttons and props.
 
 **Button interactables** are to swap the controls and action of the player visualized in the action bar.
+
 **Prop interactables** are props that can be interacted with using action specific triggers.
 
 ## FYI
