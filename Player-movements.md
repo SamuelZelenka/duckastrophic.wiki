@@ -7,7 +7,9 @@ The left and right movement is the default movements available for the player wh
 * Therefore, you should think ahead when you build your path and switch buttons accordingly throughout the game.
 
 Project paths:
+
 LEFT MOVEMENT Assets/Scripts/Actions/PlayerActions/MoveLeft.cs
+
 RIGHT MOVEMENT Assets/Scripts/Actions/PlayerActions/MoveRight.cs
 
 # JUMP
