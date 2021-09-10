@@ -1,4 +1,4 @@
-# LEFT AND RIGHT MOVEMENT
+# Left and right movement
 ## About
 The left and right movement is the default movements available for the player when you start the game. Through pressing on the button associated with the sprites of either a left or right arrow, the player will move in the same direction as the arrow.
 
@@ -12,7 +12,7 @@ Assets/Scripts/Actions/PlayerActions/MoveLeft.cs
 
 Assets/Scripts/Actions/PlayerActions/MoveRight.cs
 
-# JUMP
+# Jump
 ## About
 When the right button has been aquired and placed into an action slot, the player can press the assigned key to jump into the air. The player will also jump in a diagonal direction if the jump and a movement button is pressed at the same time.
 
@@ -21,7 +21,7 @@ When the right button has been aquired and placed into an action slot, the playe
 
 Project path: Assets/Scripts/Actions/PlayerActions/Jump.cs
 
-# LEFT AND RIGHT DASH
+# Left and right dash
 ## About
 As the left and right movement, there are two buttons with special arrows representing the left and right dash. These buttons can be aquired through picking up a button from the level. While pressing this button, the player will do a diagonal dash up in the air, in the specified direction.
 
