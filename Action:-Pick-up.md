@@ -5,3 +5,5 @@ When the PickUp button is added to the player's action bar, the player is allowe
 
 ## FYI
 * When the button is placed in the player's action bar, the player can also use the "Space" (interaction) button to pick up an object. However, to drop the object you must press the specific key in the action bar.
+
+Project path: Assets/Scripts/Actions/PlayerActions/PickUp.cs
