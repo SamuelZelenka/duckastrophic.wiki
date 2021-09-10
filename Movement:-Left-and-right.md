@@ -6,8 +6,6 @@ The left and right movement is the default movements available for the player wh
 * The left and right movements are the default buttons on the player's actionbar and can be switched out, like any other action. If you switch out the right movementbutton for jump, the player will no longer be able to move to the right.
 * Therefore, you should think ahead when you build your path and switch buttons accordingly throughout the game.
 
-Project paths:
+Project path:
 
-Assets/Scripts/Actions/PlayerActions/MoveLeft.cs
-
-Assets/Scripts/Actions/PlayerActions/MoveRight.cs
+Assets/Scripts/Actions/PlayerActions/Movement.cs
