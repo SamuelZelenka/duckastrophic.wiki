@@ -12,12 +12,9 @@ Place any swapable keys under the SwapableKeys object.
 Make sure the following objects are included in the scene (Should be if nobody messes it up)
 
 * MainCamera
-
 * StartCage
 * GoalFlag
-
 * Player
-
 * InteractablePool
 * SceneMerger
 * AudioManager
