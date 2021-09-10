@@ -7,12 +7,15 @@ Under Props in the hierarchy you find dynamic and static child objects. place sc
 Place any swapable keys under the SwapableKeys object.
 
 ## Checklist
-*Make sure the following objects are included in the scene (Should be if nobody messes it up)
+Make sure the following objects are included in the scene (Should be if nobody messes it up)
 
 * MainCamera
+
 * StartCage
 * GoalFlag
+
 * Player
+
 * InteractablePool
 * SceneMerger
 * AudioManager
@@ -20,4 +23,7 @@ Place any swapable keys under the SwapableKeys object.
 * GameSession
 
 Make sure the level is playable from start to finish.
+
+No Error messages or warnings in the console.
+
 
